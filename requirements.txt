@@ -1,0 +1,13 @@
+# Versions recorded in the source solution.ipynb run.
+# Environment: Google Colab, Linux, Python 3.13.18, Tesla T4.
+# google.colab is supplied by Colab (used only to download the final CSV).
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+lightgbm==4.6.0
+catboost==1.2.8
+torch==2.14.1+cu130
+threadpoolctl==3.8.0
